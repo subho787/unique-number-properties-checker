@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Perfect Number Checker</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div class="t">
+      <img src="logo2.PNG" height="80px" width="100px">
+        <marquee behavior="scroll" direction="left">
+            <h3>Presented by SUBHANKAR NASKAR</h3>
+        </marquee>
+    </div>
+    <div class="q">
+        <h1><b>What is perfect number ? </b> </h1></div>
+        <table>
+            <tr>
+            <th rowspan="2">
+            <h2> </h2></th></tr>
+            <tr>
+            <td><h2> <i><b>A perfect number is positive integer that is equal to the sum of its proper divisors,excluding itself    </b>
+             <br> The sum of proper divisors of a number is called its aliquot sum, so a perfect number is one that is equal to its aliquot sum. Equivalently, a perfect number is a number that is half the sum of all of its
+            <br> <u>Example:</u> 6: The proper divisors of 6 are 1, 2, and 3. 1 + 2 + 3 = 6. </i> </h2></td>
+                 <td>
+                 <div class="pic">  
+            <img src="p6.jpg"></div> </td></tr>
+        </table><br><br>
+
+    <div class="align">
+      <div class="side">  
+      <!-- Left Panel: C Code -->
+    <div class="side-panel left">
+      
+      <pre>
+        <div id="c-div" class="div-box">
+          <h2>Perfect Number<br>using C</h2>
+#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+int main() {
+  int n, i, sum = 0, num;
+  printf("Enter a number: ");
+  scanf("%d", &num);
+  n=num;
+  for(i = 1; i < n; i++) {
+    if(n % i == 0)
+      sum += i;
+  }
+  if(sum == n)
+    printf("your number 
+    %d is a Perfect Number",num);
+  else
+    printf("your number
+     %d is Non-Perfect",num);
+  getch()
+  return 0;
+}</div>
+
+<div id="js-div" class="div-box hidden">
+  <h2>Perfect Number<br>using js</h2>
+  let num = prompt("Enter a
+   number: ");
+let sum = 0;
+for (let i = 1; i < num;
+ i++) {
+  if (num % i === 0) {
+    sum += i;
+  }
+}
+if (sum == num) alert(`${num}
+   is a Perfect number.`);
+  else alert(`${num} is not a 
+  Perfect number.`);</div>
+      </pre>
+    </div><br><br></div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div class="container3">
+        <h1>Perfect Number Checker</h1>
+        <div class="nn">
+            <input type="number" id="perfectInput" placeholder="Enter a number">
+        </div>
+            <div class="nn2">
+        <button onclick="checkPerfect()">Check</button>
+    </div>
+        <p id="result"></p>
+
+        <a href="main.html" class="back-btn">Back to Home</a>
+    </div>
+    <audio id="yes" src="yes.aac"></audio>
+    <audio id="not" src="not.aac"></audio>
+    <script src="perfect.js"></script>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div class="side">    
+      <!-- Right Panel: C++ Code -->
+      <div class="side-panel right">
+        
+        <pre>
+          <div id="c++-div" class="div-box">
+            <h2>Perfect Number<br>using C++</h2>
+  #include &lt;iostream&gt;
+  using namespace std;
+  int main() {
+    int n, sum = 0;
+    cout << "Enter a number: ";
+    cin >> n;
+    for(int i = 1; i < n; i++) {
+      if(n % i == 0)
+        sum += i;
+    }
+    if(sum == n)
+      cout << "Perfect Number";
+    else
+      cout << "Not Perfect";
+    return 0;
+  }</div>
+
+  <div id="py-div" class="div-box hidden">
+    <h2>Perfect Number<br>using python</h2>
+    num = int(input("Enter
+     a number: "))
+sum = 0
+for i in range(1, num):
+    if num % i == 0:
+        sum += i
+if sum == num:
+    print(f"{num} is a 
+    Perfect number.")
+else:
+    print(f"{num} is not a 
+    Perfect number.")</div>
+        </pre>
+      </div> 
+      <br><br>
+    </div></div></div>
+    </div><br>
+    <div class="left-btn">
+      <button id="c-btn" class="round-btn active-btn" onclick="showDiv('c')"> C</button>&nbsp;&nbsp;
+      <button id="js-btn" class="round-btn" onclick="showDiv('js')">JS</button></div>
+
+     
+      <div class="right-btn">
+    <button id="c++-btn" class="round-btn active-btn" onclick="showDiv('c++')"> C++</button>&nbsp;&nbsp;
+    <button id="py-btn" class="round-btn" onclick="showDiv('py')">py</button></div>
+    <BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
+        <cenetr>
+  
+            <div class="world">
+              <img src="112.png" height="30px" width="50px" align="center"><font color="black">English</font>
+            </div></cenetr><br>
+          
+              <div class="down">  
+                <br> 
+                  <div class="down2">
+                    
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://wa.link/eei7r0" target="_blank">
+                      <img src="a66.jpeg" alt="WhatsApp"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    
+                    <a href=" https://www.instagram.com/subhonaskar29?igsh=aTdqbHlxYXhyc3k=" target="_blank">
+                      <img src="a55.jpeg" alt="Instagram"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href=" https://www.facebook.com/share/18pFeqxMcb/" target="_blank">
+                      <img src="a22.jpeg" alt="Facebook"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://twitter.com/yourhandle" target="_blank">
+                      <img src="a11.jpeg" alt="Twitter"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href=" t.me/subho_700" target="_blank">
+                      <img src="a33.jpeg" alt="Telegram"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://m.me/100080908084655?source=qr_link_share" target="_blank">
+                      <img src="a44.jpeg" alt="Messenger"/>
+                    </a>
+                      <font color="white">
+                    <p>Email:- <font color="A1C9F2">sn0394401@gmail.com </font> ||| Phone no.: +91-8345789354</p></font>
+                  </div>
+              </div>
+              <div ><b><i>
+                <a href="privacy.html#Terms-and-Services">terms and services</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="privacy.html#copyright">Copyright</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="privacy.html#privacy-policy">Privacy Policy</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="privacy.html#disclaimer">Disclaimer</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                <a href="privacy.html#about-us">ABOUT US</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     
+                <a href="privacy.html#cookie-policy">cookie Policy</a>
+              
+              </i></b>
+              </div>
+</body>
+</html>

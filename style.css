@@ -1,0 +1,207 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #111;
+    color: white;
+    overflow: hidden;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .homepage-3d, .homepage-4d {
+    display: flex;
+    /*justify-content: center;
+    align-items: center;*/
+    margin-top: 130PX;
+    margin-left: 160PX;
+    height: 10vh;
+    gap: 90px;
+  }
+  
+ h1{
+  font-size: 100px;
+ }
+  button {
+    padding: 15px 25px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00f, #0ff);
+    color: white;
+    transition: transform 0.2s, box-shadow 0.3s;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px cyan;
+    background: linear-gradient(45deg, rgb(255, 238, 86), rgb(243, 105, 105));
+    color: rgb(0, 0, 0);
+  }
+  
+  .login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('L1.jpeg') center/cover no-repeat;
+    
+  }
+  
+  .login-form { 
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.1);
+     backdrop-filter: blur(10px);
+     -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 3px solid transparent;
+    position: relative;
+    animation: borderLight 4s linear infinite;
+  }
+  
+
+  .login-form input,
+  .login-form select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #222;
+    color: rgb(0, 255, 255);
+    border: none;
+    border-radius: 8px;
+  }
+  
+  .login-form h2 {
+    margin-bottom: 15px;
+    color: #ff0;
+    font-size: 30px;
+    
+  }
+  
+  .examples {
+    font-size: 0.8rem;
+    color: lightgray;
+    margin-bottom: 10px;
+  }
+  
+  .hover-glow {
+    background: linear-gradient(45deg, #f0f, #0ff);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    transition: 0.4s;
+  }
+  
+  .hover-glow:hover {
+    box-shadow: 0 0 20px #0ff, 0 0 30px #f0f;
+    transform: scale(1.05);
+  }
+  
+  @keyframes borderLight {
+    0% {
+      box-shadow: 0 0 90px #0ff;
+    }
+    50% {
+      box-shadow: 0 0 90px #f0f;
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(229, 255, 0);
+    }
+    0% {
+      box-shadow: 0 0 90px rgb(9, 255, 0);
+    }
+    50% {
+      box-shadow: 0 0 90px rgb(86, 123, 241);
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(229, 255, 0);
+    }
+    0% {
+      box-shadow: 0 0 90px rgb(0, 47, 255);
+    }
+    50% {
+      box-shadow: 0 0 90px rgb(0, 255, 55);
+    }
+    100% {
+      box-shadow: 0 0 90px rgb(183, 0, 255);
+    }
+  }
+  
+ 
+
+  #video-container{
+    position: relative;
+    height: 100%;
+    width: 100%;
+  }
+
+  #background-video{
+      position: relative;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+      
+
+  }
+  #text-overlay{
+      position:absolute;
+      top: 50%;
+      left:50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+  }
+
+  #animated-text{
+      font-size: 48px;
+      color: #fff;
+      animation: fadeIn 2s ease-in-out;
+  }
+
+  @keyframes fadeIn{
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+
+  }
+  
+  @keyframes glowText {
+    from {
+      text-shadow: 0 0 10px #f0f, 0 0 20px #0ff;
+    }
+    to {
+      text-shadow: 0 0 20px #ff0, 0 0 40px #f0f;
+    }
+  }
+  
+  #neonCanvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    background-color: black;
+  }
+
+
+  
+  canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    z-index: 0;
+  }
+
+
+.rr-btn{
+margin-top:200%;
+
+
+}

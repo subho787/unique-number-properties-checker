@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Number Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <CENTER>
+  
+  <!-- Homepage -->
+  <section id="homepage">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <CENTER><h1><font size="50px" family="ALGERIAN" color="yellow"> NUMBER CHECKER</font></h1></CENTER><BR><BR>
+    <div class="homepage-3d">
+      
+      <button onclick="goto('prime')">PRIME NUMBER</button>&nbsp;
+      <button onclick="goto('perfect')">PERFECT NUMBER</button>&nbsp;
+      <button onclick="goto('palindrome')">PALINDROME NUMBER</button>&nbsp;
+      <button onclick="goto('ARMSTRONG')">ARMSTRONG NUMBER</button>
+    </div>
+  </section>
+
+  <!-- Login Page -->
+  <div class="blur">
+  <section id="login-page" class="hidden">
+    <div class="login-container">
+      <form class="login-form">
+        <center>
+        <h2>Login</h2></center>
+        <input type="text" placeholder="Username" required  pattern="[a-zA-Z0-9]{5,}" title="Enter a valid username (must be atleast 5 characters)" />
+        <input type="email" placeholder="Email" required />
+        <input type="tel" placeholder="Phone Number" pattern="[0-9]{10}" required title="enter your number correctly" />
+        <select required>
+          <option value="" disabled selected>Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+        <input type="password" required placeholder="Password" pattern="^(?=.*[a-zA-Z])(?=.*\d)(?=.*[@#$&*.!]).{8,15}$" title="password must have  8-15 characters, contain atleast one number and one speciasl character(@,#,$,&,*,!,.)" />
+        <p class="examples">Examples: Hello@123, Welcome@9, Xyz#2024</p>
+
+        <input type="checkbox" required/>
+        <p class="examples">Accept all <a href="privacy.html">Policy.</a> &nbsp;&nbsp;&nbsp;&nbsp;</p>
+        <button type="submit" class="hover-glow">Submit</button>
+
+        
+      </form>
+    </div>
+  </section>
+</div>
+
+  <!-- Neon Loading Page -->
+  <section id="loading" class="hidden">
+    
+    <canvas id="neonCanvas"></canvas>
+  </section>
+
+  <!-- Welcome Page -->
+  <section id="welcome" class="hidden">
+    <div class="welcome-box">
+      <div id="video-container">
+      <video   id="background-video" >
+      <source src="load1.mp4" type="video/mp4"></video>
+      <div id="text-overlay">
+          <h1 id="animated-text"></h1>
+      
+  <div class="rr-btn">
+      <br><a href="main.html">
+      <button class="hover-glow" >Ready to Use Website</button></a></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Function Area ,+ -->
+  <section id="main-functions" class="hidden">
+    <div class="homepage-4d">
+      <button onclick="goToFeature('prime')">Prime Checker</button>
+      <button onclick="goToFeature('perfect')">Perfect Checker</button>
+      <button onclick="goToFeature('palindrome')">Palindrome Checker</button>
+    </div>
+  </section>
+
+  <!-- Feature Pages -->
+  <section id="feature-page" class="hidden">
+    <h2 id="feature-title"></h2>
+    <input id="feature-input" type="text" placeholder="Enter a number..." />
+    <button onclick="checkFeature()">Check</button>
+    <p id="feature-result"></p>
+    <button onclick="backToHome()">Back to Home</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

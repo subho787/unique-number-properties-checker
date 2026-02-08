@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Palindrome Number Checker</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="t">
+      <img src="logo2.PNG" height="80px" width="100px">
+        <marquee behavior="scroll" direction="left">
+            <h3>Presented by SUBHANKAR NASKAR</h3>
+        </marquee>
+    </div>
+    <div class="q">
+        <h1><b>What is palindrome number ? </b> </h1></div>
+        <table>
+            <tr>
+            <th rowspan="2">
+            <h2> </h2></th></tr>
+            <tr>
+            <td><h2> <i>
+                <b>A number is called palindrome whets the number's reverse number same as main number</b>A palindromic number (also known as a numeral palindrome or a numeric palindrome) is a number (such as 16361) that remains the same when its digits are reversed. In other words, it has reflectional symmetry across a vertical axis. The term palindromic is derived from palindrome, which refers to a word (such as rotor or racecar) whose spelling is unchanged when its letters are reversed. 
+                <br>The first 30 palindromic numbers (in decimal) are:
+                0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33, 44, 55, 66, 77, 88, 99, 101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 202, ... (sequence A002113 in the OEIS).
+                 </i> </h2></td>
+                 <td>
+            <img src="p2.png"></td></tr>
+        </table><br><br>
+
+
+    <div class="align">
+      <div class="side">  
+        <!-- Left Panel: C Code -->
+      <div class="side-panel left">
+        
+        <pre><div id="c-div" class="div-box"><h2>Palindrome<br>Number<br>using C</h2>
+#include &lt;stdio.h&gt;
+#include &lt;conio.h&gt;
+int main() {
+  int n, i, r=0,num;
+  printf("Enter a number: ");
+  scanf("%d", &num);
+  n=num;
+  while(n!=0){
+    d=n%10;
+    r=r*10+d;
+     n=n/10
+    }
+    
+  if(r== num)
+    printf("your number %d
+     is a palindrome 
+     number",num);
+  else
+    printf("your number %d
+    is a non-palindrome 
+    number",num);
+  return 0;
+}</div>
+
+<div id="js-div" class="div-box hidden">
+  <h2>Palindrome<br>Number<br>using js</h2>
+let num = prompt("Enter
+ a number: ");
+  let strNum = 
+  num.toString();
+if (strNum === strNum.split('')
+ .reverse().join(''))
+    alert(`${num} is a 
+    Palindrome number.`);
+  else alert(`${num} is not a 
+  Palindrome number.`);
+</div>
+
+</div>
+        </pre>
+      </div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div class="container1">
+        <h1>Palindrome Number Checker</h1>
+        <div class="nn">
+            <input type="number" id="palindromeInput" placeholder="Enter a number">
+         </div>
+        <div class="nn2">
+            <button onclick="checkPalindrome()">Check</button>
+         </div>
+        <p id="palindromeResult"></p>
+
+        <a href="main.html" class="back-btn">Back to Home</a>
+    </div>
+    <audio id="yes" src="yes.aac"></audio>
+    <audio id="not" src="not.aac"></audio>
+    <script src="palindrome.js"></script>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <div class="side">    
+      <!-- Right Panel: C++ Code -->
+      <div class="side-panel right">
+        
+        <pre>
+          <div id="c++-div" class="div-box">
+          <h2>Palindrome<br>Number<br>using C++</h2>
+  #include &lt;iostream&gt;
+  using namespace std;
+  int main() {
+    int num, reversed = 0, 
+    remainder, original;
+
+   cout<<"Enter a number:";
+    cin >> num;
+    original = num;
+
+   while (num != 0) {
+     remainder = num % 10;
+     reversed=reversed*10
+     +remainder;
+     num /= 10;
+    }
+
+  if (original == reversed)
+     cout << original <<
+     "is a Palindrome 
+        number." << endl;
+  else
+    cout << original << 
+    "is not a Palindrome       
+       number." << endl;
+
+  return 0;
+  }</div>
+  <div id="py-div" class="div-box hidden">
+    <h2>Palindrome<br>Number<br>using C++</h2>
+num = int(input("Enter a 
+number: "))
+str_num = str(num)
+if str_num == str_num
+[::-1]:
+    print(f"{num} is a
+     Palindrome number.")
+else:
+    print(f"{num} is not
+     a Palindrome number.")</div>
+        </pre>
+      </div>
+    </div>
+    </div><br><div class="left-btn">
+      <button id="c-btn" class="round-btn active-btn" onclick="showDiv('c')"> C</button>&nbsp;&nbsp;
+      <button id="js-btn" class="round-btn" onclick="showDiv('js')">JS</button></div>
+
+      
+      <div class="right-btn">
+    <button id="c++-btn" class="round-btn active-btn" onclick="showDiv('c++')"> C++</button>&nbsp;&nbsp;
+    <button id="py-btn" class="round-btn" onclick="showDiv('py')">py</button></div>
+    <BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
+        <cenetr>
+  
+            <div class="world">
+              <img src="112.png" height="30px" width="50px" align="center"><font color="black">English</font>
+            </div></cenetr><br>
+          
+              <div class="down">  
+                <br> 
+                  <div class="down2">
+                    
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://wa.link/eei7r0" target="_blank">
+                      <img src="a66.jpeg" alt="WhatsApp"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    
+                    <a href=" https://www.instagram.com/subhonaskar29?igsh=aTdqbHlxYXhyc3k=" target="_blank">
+                      <img src="a55.jpeg" alt="Instagram"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href=" https://www.facebook.com/share/18pFeqxMcb/" target="_blank">
+                      <img src="a22.jpeg" alt="Facebook"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://twitter.com/yourhandle" target="_blank">
+                      <img src="a11.jpeg" alt="Twitter"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href=" t.me/subho_700" target="_blank">
+                      <img src="a33.jpeg" alt="Telegram"/>
+                    </a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="https://m.me/100080908084655?source=qr_link_share" target="_blank">
+                      <img src="a44.jpeg" alt="Messenger"/>
+                    </a>
+                      <font color="white">
+                    <p>Email:- <font color="A1C9F2">sn0394401@gmail.com </font> ||| Phone no.: +91-8345789354</p></font>
+                  </div>
+              </div>
+              <div ><b><i>
+                <a href="privacy.html #Terms-and-Services">terms and services</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="privacy.html#copyright">Copyright</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="privacy.html#privacy-policy">Privacy Policy</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="privacy.html#disclaimer">Disclaimer</a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      <a href="privacy.html#about-us">ABOUT US</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     
+      <a href="privacy.html#cookie-policy">cookie Policy</a>
+              
+              </i></b>
+              </div>
+</body>
+</html>
